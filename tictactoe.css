@@ -1,0 +1,100 @@
+.title{
+    text-align: center;
+    font-size: 40px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bolder;
+    margin-top: 3vh;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background: linear-gradient(135deg, #c7a9e9, #a1c4fd);
+}
+.game{
+    display: flex;
+    /* justify-content: center; */
+    margin-top: 6vh;
+    /* border: 1px solid black; */
+    width: 26vw;
+    flex-wrap: wrap;
+    margin-left: 17.5vw;
+}
+.box{
+    height: 17vh;
+    width: 7.5vw;
+    margin-left: 1vw;
+    border: 1px solid #F0F0F0;
+    border-radius: 10px;
+    margin-top: 2vh;
+    font-size: 50px;
+    box-shadow: rgba(25, 25, 25, 0.04) 0 0 1px 0, rgba(0, 0, 0, 0.1) 0 3px 4px 0;
+    background-color: #F0F0F0;
+    color: black;
+    font-weight: bolder;
+}
+.reset{
+    font-size: xx-large;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    padding: 1vw;
+    border-radius: 10px;
+    border: 1px solid #42B72A;
+    font-weight: bolder;
+    margin-top: 30vh;
+    margin-left: 5vw;
+    display: none;
+    background-color: #42B72A;
+}
+.show{
+    display: block;
+}
+.res{
+    padding-top: 5vh;
+    padding-bottom: 0.5vh;
+    /* color: white; */
+    /* display: block; */
+}
+.main{
+    display: flex;
+}
+.message{
+    font-size: 60px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bolder;
+}
+.container{
+    /* border: 1px solid black; */
+    margin-top: 32vh;
+    margin-left: 10vw;
+}
+.new{
+    padding: 1vw;
+    border-radius: 10px;
+    border: 1px solid #42B72A;
+    background-color: #42B72A;
+    margin-top: 5vh;
+    margin-left: 4.5vw;
+}
+.hide {
+    display: none;
+}
+.a{
+    text-decoration: none;
+    font-size: xx-large;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    color: white;
+    font-weight: bolder;
+}
+.turn{
+    font-size: 60px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-top: 7vh;
+    padding-bottom: 9.7vh;
+    margin-left: 42vw;
+    display: none;
+}
+.show1{
+    display: block;
+}
+
